@@ -11,3 +11,5 @@ usethis::edit_r_environ()
 
 #gerar token
 usethis::create_github_token()
+
+usethis::use_git()
